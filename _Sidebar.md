@@ -2,7 +2,6 @@
   * [Roadmap](./Roadmap)
   * [FAQ](./FAQ)
     * [Deployment](./deployment)
-    * [Feature toggles](./Feature-Toggles)
     * [Webpack](./webpack)
     * [Docker local setup](./Docker-local-setup)
   * [Coding guidelines & standards](./Coding-guidelines-&-standards)
