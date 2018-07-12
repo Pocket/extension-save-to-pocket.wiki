@@ -39,6 +39,7 @@ To setup jest for other pocket react apps follow these steps: (note this is alre
     "react-test-renderer": "^16.0.0",
 ```
 2. Update your circle `config.yml` file to run jest tests 
+<img width="590" alt="screen shot 2018-07-12 at 9 48 12 am" src="https://user-images.githubusercontent.com/1546207/42647725-a13a56ae-85b9-11e8-8747-f0f2a58767df.png">
 
 
 4. Add a .babelrc to the root of your repo 
