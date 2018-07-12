@@ -11,6 +11,6 @@
     * [storybook](./storybook-📚) 📚
 
   * [Testing](./testing)
-    * [unit tests | jest](./unit-tests)
-    * [functional tests | cypress](./functional-tests)
+    * [unit tests](./unit-tests)
+    * [functional tests](./functional-tests)
 
