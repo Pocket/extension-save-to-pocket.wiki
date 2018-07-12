@@ -1,5 +1,7 @@
 To use this repo as an example for getting started and to setup jest in another pocket repo.
 
+<img width="593" alt="screen shot 2018-07-12 at 10 05 42 am" src="https://user-images.githubusercontent.com/1546207/42648241-32a35432-85bb-11e8-9bb0-96907b7e1f73.png">
+
 ### Outcome
 The outcome is simple:
 1. Run the app locally
