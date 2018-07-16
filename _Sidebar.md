@@ -12,5 +12,6 @@
 
   * [Testing](./testing)
     * [unit tests](./unit-tests)
+    * [storyshots](./storyshots)
     * [functional tests](./functional-tests)
 
