@@ -59,3 +59,8 @@ initStoryshots({
 ![screen shot 2018-07-16 at 12 26 37 pm](https://user-images.githubusercontent.com/1546207/42778916-8a5f1842-88f3-11e8-8e9b-22fe63555f9b.png)
 
 ![screen shot 2018-07-16 at 12 21 40 pm](https://user-images.githubusercontent.com/1546207/42778712-df827d1a-88f2-11e8-9009-d0bee4fdce1d.png)
+
+# 5. Update your snapshots
+`npm test -- -u` will update snapshots
+
+<img width="817" alt="screen shot 2018-07-16 at 1 03 17 pm" src="https://user-images.githubusercontent.com/1546207/42780708-d2527c5c-88f8-11e8-8de8-cbb6d6cbaac7.png">
