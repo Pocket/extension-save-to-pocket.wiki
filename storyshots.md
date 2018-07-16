@@ -53,6 +53,7 @@ initStoryshots({
 ```
 
 ## 4. Run your jest tests
+`npm test`
 - Upon running your jest tests you should now see storyshots generated.
 
 ![screen shot 2018-07-16 at 12 26 37 pm](https://user-images.githubusercontent.com/1546207/42778916-8a5f1842-88f3-11e8-8e9b-22fe63555f9b.png)
